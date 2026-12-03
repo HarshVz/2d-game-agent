@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Agent"
+  short_description: "Build, playtest, and tune original 2D games and bots with replayable checks"
+  default_prompt: "Use $game-agent to add or fix one mechanic in my 2D game, verify it with real controls and a replay or test, and report exactly what was checked."

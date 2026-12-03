@@ -1,0 +1,24 @@
+{
+  "image": "player_slash.png",
+  "frameWidth": 64,
+  "frameHeight": 64,
+  "columns": 6,
+  "rows": 1,
+  "frameCount": 6,
+  "margin": 0,
+  "spacing": 0,
+  "order": "row-major",
+  "pivot": { "x": 32, "y": 60 },
+  "grounded": true,
+  "footTolerancePx": 1,
+  "loop": false,
+  "facing": "right",
+  "frames": [
+    { "index": 0, "durationMs": 50, "tag": "windup" },
+    { "index": 1, "durationMs": 50, "tag": "windup" },
+    { "index": 2, "durationMs": 33, "tag": "active" },
+    { "index": 3, "durationMs": 33, "tag": "active" },
+    { "index": 4, "durationMs": 66, "tag": "recovery" },
+    { "index": 5, "durationMs": 66, "tag": "recovery" }
+  ]
+}

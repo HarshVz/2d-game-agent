@@ -1,0 +1,13 @@
+{
+  "tickRate": 60,
+  "attacks": {
+    "slash1": {
+      "startup": 4, "active": 3, "recovery": 8,
+      "hitbox": { "offsetX": 12, "offsetY": -20, "width": 30, "height": 24 },
+      "damage": 10, "hitstop": 3, "multihit": false,
+      "chain": { "to": "slash2", "windowTicks": 6, "bufferTicks": 6 },
+      "cancelableInto": ["dodge"],
+      "notes": "Sprite frame durations are separate from hitbox timing; keep both here."
+    }
+  }
+}
